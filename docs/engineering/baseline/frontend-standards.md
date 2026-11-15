@@ -1,5 +1,7 @@
 # Frontend & Web Application Standards — Hiranyam AI Ecosystem
 
+Mandatory for every UI task: follow the [screen-by-screen review and correction standard](ui-screen-review-standard.md). Inventory affected screens/states, fix confirmed issues and retain retest evidence before developer delivery.
+
 > **Standards for frontend engineering, directory structures, responsive UI design, brand endorsement, and static asset allocation.**
 
 ---

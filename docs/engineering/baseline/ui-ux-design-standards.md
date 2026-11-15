@@ -1,5 +1,7 @@
 # UI/UX Design System & Experience Standards
 
+Mandatory for every UI task: follow the [screen-by-screen review and correction standard](ui-screen-review-standard.md). Inventory affected screens/states, fix confirmed issues and retain retest evidence before developer delivery.
+
 This document defines the mandatory, company-wide UI/UX Design Principles, Interaction Standards, and Design System rules that must be followed across all client web applications, dashboards, portals, and mobile interfaces developed under the organization.
 
 ---
