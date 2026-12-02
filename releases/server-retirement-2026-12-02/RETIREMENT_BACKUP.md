@@ -2,7 +2,7 @@
 
 dentist | VPS 72.62.198.241 | 2 December 2026
 
-The user authorized retirement after Git preservation. Sensitive payload publication was rejected by automatic approval review. Full authenticated archives are prepared locally; no deletion may proceed on the basis of this preparation record alone.
+The user authorized retirement after Git preservation. The user explicitly approved source/manifests in Git with full backups encrypted locally. These verified local snapshots satisfy that revised preservation policy; encrypted payloads are never uploaded to Git.
 
 | Control | Value |
 | --- | --- |
@@ -27,6 +27,8 @@ The utility decrypts archives only. Inspect host archives before extraction. Ima
 | initial-host | 0.08 | 1 |
 | images | 49.15 | 2 |
 | initial-container-1 | 51.12 | 2 |
+| final-host | 0.00 | 1 |
+| final-container-1 | 0.00 | 1 |
 
 The ciphertext archives include sensitive configuration and possibly project data. No plaintext credential, database row or private key is committed. Keep recovery access restricted to authorized project personnel.
 

@@ -62,6 +62,40 @@
           "sha256": "d797d643950d3e777aff2287bdd355a60f98e980ddefa94f6b71ceb20ee68ee1"
         }
       ]
+    },
+    {
+      "label": "final-host",
+      "format": "tar.gz",
+      "context": "HAL retirement 2026-12-02 dentist final-host",
+      "salt": "g/vWiquASKhVfMw5EdKqjraYoHXKqTKrZBw7+ZXTtaY=",
+      "nonce": "rlshgGEW+cVVop0h",
+      "tag": "xXSouAMM5pU3sADHUc08JA==",
+      "plaintext_sha256": "823c621511b851dbe2d0e0e97e40be424dd6342f6cf92615e9ce59d30b48a470",
+      "plaintext_bytes": 3600,
+      "parts": [
+        {
+          "file": "final-host.part001.bin",
+          "bytes": 3600,
+          "sha256": "5c3b93e669a2cff2871afc88b7c81134303168a61dffa91ef64ca63b4d57098e"
+        }
+      ]
+    },
+    {
+      "label": "final-container-1",
+      "format": "tar.gz",
+      "context": "HAL retirement 2026-12-02 dentist final-container-1",
+      "salt": "BvikqD90i090XlTzHU+xrLIhmQPlRa3OuA9NKdEC7/Q=",
+      "nonce": "InfGwvZWrg0Z6PYy",
+      "tag": "EdTyBzaCERGL1j0Uchxl9w==",
+      "plaintext_sha256": "da8eab41bcad14002957a810aa1892038682a3fc914c1f4f044b41ef7f32c764",
+      "plaintext_bytes": 3087,
+      "parts": [
+        {
+          "file": "final-container-1.part001.bin",
+          "bytes": 3087,
+          "sha256": "4b918b89ffe3c929765e025e412832cd890e9ff27793bb36548dceef296b0e50"
+        }
+      ]
     }
   ],
   "encryption": "AES-256-GCM / HKDF-SHA256 from original SSH private-key file"
