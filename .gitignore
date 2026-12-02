@@ -16,3 +16,6 @@ coverage/
 *.log
 .DS_Store
 Thumbs.db
+
+# Sensitive encrypted snapshots are local-only pending explicit publication approval.
+/.retirement-backups/

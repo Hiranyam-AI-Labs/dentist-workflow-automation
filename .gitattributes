@@ -1,0 +1,3 @@
+
+# Preserve vector documentation without line-ending conversion.
+*.pdf binary

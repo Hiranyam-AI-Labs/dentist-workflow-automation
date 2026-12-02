@@ -1,0 +1,68 @@
+{
+  "project": "dentist",
+  "version": 1,
+  "components": [
+    {
+      "label": "initial-host",
+      "format": "tar.gz",
+      "context": "HAL retirement 2026-12-02 dentist initial-host",
+      "salt": "UWv0nkT1A+poFe4iwBgJOao5axDs51hJkFT7toxDPrs=",
+      "nonce": "RG9WCeAyTVKCmpqw",
+      "tag": "Bz9TYLkpBVqAXKOJt/L+NA==",
+      "plaintext_sha256": "1903d21c3bc973eade5171ddfca32b4af3e3d0ef0707cebd8dbbd5cacabcfdf2",
+      "plaintext_bytes": 88008,
+      "parts": [
+        {
+          "file": "initial-host.part001.bin",
+          "bytes": 88008,
+          "sha256": "a542085f3af50f19ac902988559432fc9fa763b69f2f668ed1e10d9d4188ecf4"
+        }
+      ]
+    },
+    {
+      "label": "images",
+      "format": "tar.gz",
+      "context": "HAL retirement 2026-12-02 dentist images",
+      "salt": "9EsmuitmMBknqbjjBxXgBsY8Dauz5MNAJSYM4nz0mKw=",
+      "nonce": "oKu3NPRZ+aCuFYeH",
+      "tag": "Da/VpuhJfg+UiNsMgVKWQg==",
+      "plaintext_sha256": "f590417664db2b3d02b50a242e71f64694bfdeee4bc81eb401354bf4bca3dbc3",
+      "plaintext_bytes": 51538892,
+      "parts": [
+        {
+          "file": "images.part001.bin",
+          "bytes": 50331648,
+          "sha256": "0d2a2805949d4ddc4c9d903bb42ad9276182146424116073c3d044c6782dce9f"
+        },
+        {
+          "file": "images.part002.bin",
+          "bytes": 1207244,
+          "sha256": "390256f30108e7a710ecc86d8bf947ad9c4830a1efb2a10d4bbb07d01390be88"
+        }
+      ]
+    },
+    {
+      "label": "initial-container-1",
+      "format": "tar.gz",
+      "context": "HAL retirement 2026-12-02 dentist initial-container-1",
+      "salt": "BhvbIcuKdijdaqiPBhzEWXNKQkd//1DpdF+SkGNbd+s=",
+      "nonce": "cE/M1j0WA8ltk9zF",
+      "tag": "EaCZ6XuffNYVdywNEsADLA==",
+      "plaintext_sha256": "73f134a1471d4a306f3ab6a2770f64e9876fde2afe7ec4ca7f270e6de80a68d2",
+      "plaintext_bytes": 53602308,
+      "parts": [
+        {
+          "file": "initial-container-1.part001.bin",
+          "bytes": 50331648,
+          "sha256": "61237d5460bd316afdf6ca5723a351def91f3984cfc5821fe9b447a33c23b175"
+        },
+        {
+          "file": "initial-container-1.part002.bin",
+          "bytes": 3270660,
+          "sha256": "d797d643950d3e777aff2287bdd355a60f98e980ddefa94f6b71ceb20ee68ee1"
+        }
+      ]
+    }
+  ],
+  "encryption": "AES-256-GCM / HKDF-SHA256 from original SSH private-key file"
+}
