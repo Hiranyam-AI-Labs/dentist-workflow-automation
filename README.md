@@ -1,5 +1,7 @@
 # 🦷 Dentist Workflow Automation Platform
 
+**VPS hosting retired on 2 December 2026. Local source is retained; recovery records are in releases/server-retirement-2026-12-02/. Full encrypted backups stay local in .retirement-backups/2026-12-02/.**
+
 > **Production-oriented Conversational AI, Lead Qualification, Real-Time Calendar Scheduling, and No-Show Reduction Engine for Dental Clinics.**
 
 ---

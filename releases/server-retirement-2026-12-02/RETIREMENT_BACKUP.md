@@ -1,5 +1,7 @@
 # Preserved server deployment
 
+**Hosting status: retired and verified on 2 December 2026. Full backups stay encrypted locally under the explicit user-approved policy. See RETIREMENT_COMPLETION.md/PDF.**
+
 dentist | VPS 72.62.198.241 | 2 December 2026
 
 The user authorized retirement after Git preservation. The user explicitly approved source/manifests in Git with full backups encrypted locally. These verified local snapshots satisfy that revised preservation policy; encrypted payloads are never uploaded to Git.
